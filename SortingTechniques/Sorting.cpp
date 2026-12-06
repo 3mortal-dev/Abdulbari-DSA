@@ -7,7 +7,9 @@
     Merge Sort
 */
 
-#include <bits/stdc++.h>
+#include <iostream>
+#include <vector>
+#include <algorithm>
 
 #define all(a) (a).begin(), (a).end()
 #define ll long long

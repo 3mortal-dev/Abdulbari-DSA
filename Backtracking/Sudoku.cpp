@@ -1,4 +1,6 @@
-#include <bits/stdc++.h>
+#include <iostream>
+#include <vector>
+#include <iomanip>
 
 #define all(a) (a).begin(), (a).end()
 #define ll long long

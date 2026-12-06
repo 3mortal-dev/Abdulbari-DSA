@@ -1,0 +1,2 @@
+add_library(SinglyLinkedList INTERFACE)
+target_include_directories(SinglyLinkedList INTERFACE ${CMAKE_CURRENT_SOURCE_DIR})

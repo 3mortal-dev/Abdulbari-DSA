@@ -1,4 +1,4 @@
-#include <iostream>
+#pragma once
 #include <limits>
 #include <stdexcept>
 #include <initializer_list>
@@ -41,7 +41,7 @@ public:
   Node<T> *linearSearch(T target);
   bool isEmpty() const;
   Node<T> *nodeAt(int idx) const;
-  T at(int idx) const;
+  T at(const int idx) const;
   void insertAt(int idx, T val);
   void insertAtHead(T data);
   void insertAtTail(T val);
@@ -59,3 +59,4 @@ public:
   void merge(const LinkedList<T> &list);
   void clear();
 };
+#include "LinkedList.cpp"

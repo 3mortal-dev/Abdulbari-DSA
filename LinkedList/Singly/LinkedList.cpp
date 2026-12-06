@@ -173,7 +173,7 @@ Node<T> *LinkedList<T>::nodeAt(int idx) const
 // ==================================
 
 template <typename T>
-T LinkedList<T>::at(int idx) const
+T LinkedList<T>::at(const int idx) const
 {
   return nodeAt(idx)->data;
 }

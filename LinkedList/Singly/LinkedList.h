@@ -31,7 +31,7 @@ public:
   {
     return tail;
   }
-  void iterativeDisplay();
+  void iterativeDisplay() const;
   void recursiveDisplay();
   size_t size() const;
   T sum() const;

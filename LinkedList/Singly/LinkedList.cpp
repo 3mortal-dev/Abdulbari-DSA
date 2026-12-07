@@ -40,7 +40,7 @@ LinkedList<T>::LinkedList(std::initializer_list<T> values)
 // ==================================
 
 template <typename T>
-void LinkedList<T>::iterativeDisplay()
+void LinkedList<T>::iterativeDisplay() const
 {
   Node<T> *temp = this->head;
   while (temp)
